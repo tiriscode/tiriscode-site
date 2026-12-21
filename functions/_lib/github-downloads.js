@@ -1,5 +1,8 @@
-const RELEASE = 'https://github.com/tiriscode/tiriscode/releases/download/apps/';
-const API = 'https://api.github.com/repos/tiriscode/tiriscode/releases/tags/apps';
+const RELEASE =
+  'https://github.com/tiriscode/tiriscode-site/releases/download/apps/';
+
+const API =
+  'https://api.github.com/repos/tiriscode/tiriscode-site/releases/tags/apps';
 export const FILENAMES = new Set([
   'mutashabihat-warsh.apk',
   'textvoice.apk',
