@@ -11,7 +11,7 @@
     },
     "zad-al-muslim": {
       "filename": "zad-al-muslim.apk",
-      "version": "2.2.1",
+      "version": "3.0.13",
       "version_code": 221,
       "min_sdk": 26,
       "package": "com.tiriscode.zadalmuslim",
@@ -29,7 +29,7 @@
     },
     "nouakchott-cadastre": {
       "filename": "nouakchott-cadastre.apk",
-      "version": "1.16.3",
+      "version": "1.16.6",
       "version_code": 42,
       "min_sdk": 23,
       "package": "com.tiriscode.nouakchottcadastre",
@@ -47,7 +47,7 @@
     },
     "my-agenda": {
       "filename": "my-agenda.apk",
-      "version": "1.0.0",
+      "version": "1.0.15",
       "version_code": 1,
       "min_sdk": 26,
       "package": "app.ajendati",
