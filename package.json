@@ -17,5 +17,5 @@
     "dhametPublicPath": "/dhamet",
     "dhametWorkerRoute": "tiriscode.com/dhamet/api/*"
   },
-  "dhametBuild": "computer-pvs-2.13.38-analytics-v19-clean1"
+  "dhametBuild": "computer-pvs-2.13.38-analytics-v19-clean1-brand-neutral"
 }

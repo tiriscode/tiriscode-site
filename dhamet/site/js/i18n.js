@@ -146,8 +146,8 @@
           "b1": "ظامت (Dhamet) لعبة موريتانية تقليدية تعتمد على التفكير والتخطيط وحسن قراءة الحركة.",
           "b2": "تُلعب على رقعة من نقاط ومسارات، وتختلف عن الداما الشائعة في شكل الرقعة واتجاهات اللعب وبعض القواعد الأساسية.",
           "b3": "تعتمد اللعبة على التمركز الجيد، واستغلال فرص الأسر، وحسن توقيت ترقية القطع إلى ظائم.",
-          "b4": "تطبيق ظامت من إنشاء وتطوير تيرس كود، وهي الجهة المالكة لحقوقه، ويمكنكم زيارة موقع الشركة للتعرف على منتجاتها على الرابط التالي: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>.",
-          "small": "ظامت لعبة موريتانية تقليدية تعتمد على التفكير والتخطيط وحسن قراءة الحركة. تطبيق ظامت من إنشاء وتطوير تيرس كود، وهي الجهة المالكة لحقوقه. موقع الشركة: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>."
+          "b4": "تطبيق ظامت من إنشاء وتطوير تيرس كود، وهي الجهة المالكة لحقوقه، ويمكنكم زيارة موقع تيرس كود للتعرف على منتجاتها على الرابط التالي: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>.",
+          "small": "ظامت لعبة موريتانية تقليدية تعتمد على التفكير والتخطيط وحسن قراءة الحركة. تطبيق ظامت من إنشاء وتطوير تيرس كود، وهي الجهة المالكة لحقوقه. موقع تيرس كود: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>."
         }
       }
     },
@@ -717,8 +717,8 @@
           "b1": "Dhamet is a traditional Mauritanian game built on thinking, planning, and reading movement well.",
           "b2": "It is played on a board of points and paths, and it differs from common checkers in board shape, directions of play, and some core rules.",
           "b3": "The game depends on good positioning, using capture opportunities, and choosing the right moment to promote pieces into Dhaim.",
-          "b4": "The Dhamet application was created and developed by TirisCode, the rights holder. You can visit the company website to learn about its products: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>.",
-          "small": "Dhamet is a traditional Mauritanian strategy game based on thinking, planning, and reading movement well. The application was created and developed by TirisCode. Company website: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>."
+          "b4": "The Dhamet application was created and developed by TirisCode, the rights holder. You can visit the TirisCode website to learn about its products: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>.",
+          "small": "Dhamet is a traditional Mauritanian strategy game based on thinking, planning, and reading movement well. The application was created and developed by TirisCode. TirisCode website: <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>."
         }
       }
     },
@@ -1288,8 +1288,8 @@
           "b1": "Dhamet est un jeu mauritanien traditionnel fondé sur la réflexion, la planification et une bonne lecture du mouvement.",
           "b2": "Il se joue sur un plateau de points et de trajets, et se distingue des dames courantes par la forme du plateau, les directions de jeu et certaines règles fondamentales.",
           "b3": "Le jeu repose sur un bon placement, l’exploitation des occasions de prise et le bon moment pour promouvoir les pièces en Dhaïm.",
-          "b4": "L’application Dhamet a été créée et développée par TirisCode, titulaire des droits. Vous pouvez visiter le site de l’entreprise pour découvrir ses produits : <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>.",
-          "small": "Dhamet est un jeu stratégique mauritanien traditionnel fondé sur la réflexion, la planification et une bonne lecture du mouvement. L’application a été créée et développée par TirisCode. Site de l’entreprise : <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>."
+          "b4": "L’application Dhamet a été créée et développée par TirisCode, titulaire des droits. Vous pouvez visiter le site de TirisCode pour découvrir ses produits : <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>.",
+          "small": "Dhamet est un jeu stratégique mauritanien traditionnel fondé sur la réflexion, la planification et une bonne lecture du mouvement. L’application a été créée et développée par TirisCode. Site de TirisCode : <a href=\"https://tiriscode.com\" target=\"_blank\" rel=\"noopener\">tiriscode.com</a>."
         }
       }
     },

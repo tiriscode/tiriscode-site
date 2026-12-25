@@ -1046,7 +1046,7 @@ const btnRegister = qs("#btnRegister", root);
         } catch (_) {}
 
         syncFooterText(document);
-        syncCompanyPublicLinks(document, lang);
+        syncTirisCodePublicLinks(document, lang);
         ensureMobileNavToggle(qs(".z-topbar"), lang);
       }
 
@@ -1077,7 +1077,7 @@ const btnRegister = qs("#btnRegister", root);
             var href = String(a.getAttribute("href") || "");
             if (!href) return;
 
-            if (a.getAttribute("data-company-home") === "true" || (a.classList && a.classList.contains("z-nav-home"))) {
+            if (a.getAttribute("data-tiriscode-home") === "true" || (a.classList && a.classList.contains("z-nav-home"))) {
               e.preventDefault();
               e.stopPropagation();
               try { location.href = "https://tiriscode.com"; } catch (_) {}
@@ -1124,7 +1124,7 @@ if (isHome && shouldResume()) {
         return "ar";
       }
 
-      function getCompanyPublicUrl(kind, lang) {
+      function getTirisCodePublicUrl(kind, lang) {
         var l = normalizePublicLang(lang || AppPref.getLang());
         var legalBase = "https://tiriscode.com/legal/dhamet";
         if (l === "ar") legalBase += "/ar";
@@ -1145,20 +1145,20 @@ if (isHome && shouldResume()) {
         base = base || getBaseHref();
         var lang = AppPref.getLang();
         return [
-          { href: getCompanyPublicUrl("terms", lang), key: 'pages.nav.terms', shortKey: 'pages.navShort.terms', external: true, legalKind: 'terms' },
-          { href: getCompanyPublicUrl("privacy", lang), key: 'pages.nav.privacy', shortKey: 'pages.navShort.privacy', external: true, legalKind: 'privacy' },
-          { href: getCompanyPublicUrl("rules", lang), key: 'pages.nav.rules', shortKey: 'pages.nav.rules', external: true, legalKind: 'rules' },
-          { href: getCompanyPublicUrl("contact", lang), key: 'pages.nav.contact', shortKey: 'pages.navShort.contact', external: true, legalKind: 'contact' }
+          { href: getTirisCodePublicUrl("terms", lang), key: 'pages.nav.terms', shortKey: 'pages.navShort.terms', external: true, legalKind: 'terms' },
+          { href: getTirisCodePublicUrl("privacy", lang), key: 'pages.nav.privacy', shortKey: 'pages.navShort.privacy', external: true, legalKind: 'privacy' },
+          { href: getTirisCodePublicUrl("rules", lang), key: 'pages.nav.rules', shortKey: 'pages.nav.rules', external: true, legalKind: 'rules' },
+          { href: getTirisCodePublicUrl("contact", lang), key: 'pages.nav.contact', shortKey: 'pages.navShort.contact', external: true, legalKind: 'contact' }
         ];
       }
 
-      function syncCompanyPublicLinks(root, lang) {
+      function syncTirisCodePublicLinks(root, lang) {
         var scope = root || document;
         var useLang = normalizePublicLang(lang || AppPref.getLang());
         qsa('[data-tiriscode-link]', scope).forEach(function (a) {
           var kind = String(a.getAttribute('data-tiriscode-link') || '').trim();
           if (!kind) return;
-          a.href = getCompanyPublicUrl(kind, useLang);
+          a.href = getTirisCodePublicUrl(kind, useLang);
         });
       }
 
@@ -1224,7 +1224,7 @@ function buildTopbar() {
                 '<span class="z-hamburger" aria-hidden="true"><span></span></span>' +
               '</button>' +
               '<nav class="z-nav" data-i18n-aria-label="aria.primaryNav">' +
-                '<a class="z-nav-home" href="https://tiriscode.com" data-company-home="true" data-i18n="buttons.home"></a>' +
+                '<a class="z-nav-home" href="https://tiriscode.com" data-tiriscode-home="true" data-i18n="buttons.home"></a>' +
                 getPublicLinks(base).map(function (item) {
                   var attrs = item.external ? ' data-tiriscode-link="' + item.legalKind + '"' : '';
                   return '<a href="' + item.href + '"' + attrs + ' data-i18n="' + item.key + '"></a>';
@@ -1513,11 +1513,11 @@ function buildTopbar() {
       window.ZShell.getPublicLinks = function (base) {
         return getPublicLinks(base);
       };
-      window.ZShell.getCompanyPublicUrl = function (kind, lang) {
-        return getCompanyPublicUrl(kind, lang);
+      window.ZShell.getTirisCodePublicUrl = function (kind, lang) {
+        return getTirisCodePublicUrl(kind, lang);
       };
-      window.ZShell.syncCompanyPublicLinks = function (root, lang) {
-        return syncCompanyPublicLinks(root, lang);
+      window.ZShell.syncTirisCodePublicLinks = function (root, lang) {
+        return syncTirisCodePublicLinks(root, lang);
       };
       window.ZShell.getFooterText = function () {
         return getFooterText();
